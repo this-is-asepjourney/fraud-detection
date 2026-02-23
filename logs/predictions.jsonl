@@ -1,0 +1,6 @@
+{"ts": "2026-02-23T08:27:45.317212Z", "n_samples": 1, "n_fraud": 0, "predictions": [0], "latency_ms": 2.34, "probabilities": [0.0001]}
+{"ts": "2026-02-23T08:27:45.372538Z", "n_samples": 2, "n_fraud": 0, "predictions": [0, 0], "latency_ms": 1.79, "probabilities": [0.0002, 0.0002]}
+{"ts": "2026-02-23T08:29:23.775518Z", "n_samples": 1, "n_fraud": 0, "predictions": [0], "latency_ms": 3.03, "probabilities": [0.0001]}
+{"ts": "2026-02-23T08:29:23.795044Z", "n_samples": 2, "n_fraud": 0, "predictions": [0, 0], "latency_ms": 0.99, "probabilities": [0.0002, 0.0002]}
+{"ts": "2026-02-23T08:32:04.590186Z", "n_samples": 1, "n_fraud": 0, "predictions": [0], "latency_ms": 1.1, "probabilities": [0.0001]}
+{"ts": "2026-02-23T08:32:04.611599Z", "n_samples": 2, "n_fraud": 0, "predictions": [0, 0], "latency_ms": 3.22, "probabilities": [0.0002, 0.0002]}
